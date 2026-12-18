@@ -90,12 +90,12 @@ window.SITE = {
       title: "Mafia Night",
       status: "Live",
       type: "Web Game",
-      technologies: ["HTML", "CSS", "JavaScript"],
-      description: "A web-based game for Mafia Night, a social deduction party game.",
-      longDescription: "Mafia Night is a web-based game where the classic social deduction game is played in the browser: secret roles are dealt and night actions and votes run in-app. Built with clean HTML, CSS and JavaScript.",
-      keyFeatures: ["Web-based game flow", "Role dealing and night actions", "Runs in the browser"],
+      technologies: ["HTML", "CSS", "JavaScript", "PWA"],
+      description: "A mobile-friendly multiplayer web version of the Mafia social deduction party game for 6–30 players, with a built-in moderator and a public display mode.",
+      longDescription: "Mafia Night is a mobile-first, server-authoritative multiplayer Mafia game. Up to 30 players join one shared room on their own devices, with no separate human host required. Editions: Simple (Mafia, Doctor, Civilians) and Grandma (adds Grandma). The built-in moderator handles automatic role dealing, server-side timers and hold-to-reveal cards, shared-device narration cues with a browser text-to-speech fallback, QR code join, the ready check and automatic win checks. Living players can chat during discussion and voting, eliminated players have their own chat, and a silent public display mode is available via /?display=CODE. The PWA can be installed in supported browsers and active rooms can be restored from a JSON snapshot.",
+      keyFeatures: ["6–30 players in one shared room, no separate host", "Simple (Mafia, Doctor, Civilians) and Grandma editions", "Server-authoritative roles, night actions and individual votes", "Built-in moderator: role dealing, timers, hold-to-reveal, narration cues, QR join", "Ready check, chat, public display mode, PWA and snapshot restore"],
       modelUrl: "",
-      githubUrl: "https://github.com/Muawaz089/mafia-night", liveUrl: ""
+      githubUrl: "https://github.com/Muawaz089/mafia-night", liveUrl: "https://mafia-night-mn.up.railway.app/"
     },
     {
       id: "customer-data", title: "Customer Data Cleanup", status: "Completed",

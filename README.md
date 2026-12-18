@@ -52,7 +52,7 @@ An e-commerce store with an AR-based product experience: browse the catalog, add
 
 **Mafia Night**
 
-A web-based game for the Mafia Night social deduction party game.
+A mobile-friendly, server-authoritative multiplayer Mafia game for 6–30 players in one shared room, with a built-in moderator, editions (Simple and Grandma), a public display mode and PWA install. Live at https://mafia-night-mn.up.railway.app/
 
 ---
 
