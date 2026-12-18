@@ -46,9 +46,13 @@ A responsive personal portfolio showcasing my skills, services, projects, and co
 
 A web application built with Node.js and Express.js that generates jokes across different categories.
 
-**Lumina Furniture**
+**Furnora**
 
-An AR-based furniture shopping experience designed to help customers visualize furniture in their own spaces.
+An e-commerce store with an AR-based product experience: browse the catalog, add items to a cart, and place products in your room with AR.
+
+**Mafia Night**
+
+A themed party website for the Mafia Night event with schedule and signup sections.
 
 ---
 

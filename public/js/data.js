@@ -66,14 +66,28 @@ window.SITE = {
       modelUrl: "", githubUrl: "", liveUrl: "https://muawaz089.github.io/TinDog/"
     },
     {
-      id: "furniture", title: "Furniture Store", status: "In progress",
-      type: "Full Stack",
+      id: "furnora",
+      title: "Furnora",
+      status: "Live",
+      type: "E-Commerce",
       technologies: ["Node.js", "Express", "Tailwind CSS", "model-viewer"],
-      description: "A furniture store where you can view products in 3D and place them in your room with AR.",
-      longDescription: "Furniture Store is a full-stack store with a product showcase, cart and checkout. Each product opens in an interactive 3D viewer, and on phones the AR button places the item in your space. This project is still being built.",
-      keyFeatures: ["Interactive 3D product viewer", "AR placement on supported phones", "Product catalog, cart and wishlist"],
+      description: "An e-commerce store where you can browse products, add them to a cart, and place items in your room with AR.",
+      longDescription: "Furnora is a full-stack e-commerce store with a product showcase, cart and checkout. Each product opens in an interactive 3D viewer, and on phones the AR button places the item in your space.",
+      keyFeatures: ["Interactive 3D product viewer", "AR placement on supported phones", "Product catalog, cart and checkout"],
       modelUrl: "",
-      githubUrl: "", liveUrl: ""
+      githubUrl: "", liveUrl: "https://muawaz089.github.io/Furnora/"
+    },
+    {
+      id: "mafia-night",
+      title: "Mafia Night",
+      status: "Live",
+      type: "Landing Page",
+      technologies: ["HTML", "CSS", "JavaScript"],
+      description: "A themed party website for Mafia Night with schedule and signup sections.",
+      longDescription: "Mafia Night is a themed event website with a striking hero, schedule and signup sections for the party. Built with clean HTML, CSS and JavaScript.",
+      keyFeatures: ["Themed party design", "Schedule and signup sections", "Responsive layout"],
+      modelUrl: "",
+      githubUrl: "", liveUrl: "https://muawaz089.github.io/Mafia-Night/"
     },
     {
       id: "customer-data", title: "Customer Data Cleanup", status: "Completed",
