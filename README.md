@@ -52,7 +52,7 @@ An e-commerce store with an AR-based product experience: browse the catalog, add
 
 **Mafia Night**
 
-A themed party website for the Mafia Night event with schedule and signup sections.
+A web-based game for the Mafia Night social deduction party game.
 
 ---
 

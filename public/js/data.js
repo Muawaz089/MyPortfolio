@@ -23,6 +23,14 @@ window.SITE = {
       title: "Website Debugging",
       summary: "Find and fix layout breaks, mobile issues and JavaScript bugs quickly.",
       bullets: ["CSS and layout bug fixes", "Mobile and cross-browser repairs", "Clear explanation of every fix"]
+    },
+    {
+      id: "fullsite",
+      type: "Web",
+      icon: "CODE",
+      title: "Full Website Design",
+      summary: "Complete websites from design to launch, not just landing pages.",
+      bullets: ["Full website design and build", "Responsive across all screen sizes", "Deployment ready"]
     }
   ],
 
@@ -81,13 +89,13 @@ window.SITE = {
       id: "mafia-night",
       title: "Mafia Night",
       status: "Live",
-      type: "Landing Page",
+      type: "Web Game",
       technologies: ["HTML", "CSS", "JavaScript"],
-      description: "A themed party website for Mafia Night with schedule and signup sections.",
-      longDescription: "Mafia Night is a themed event website with a striking hero, schedule and signup sections for the party. Built with clean HTML, CSS and JavaScript.",
-      keyFeatures: ["Themed party design", "Schedule and signup sections", "Responsive layout"],
+      description: "A web-based game for Mafia Night, a social deduction party game.",
+      longDescription: "Mafia Night is a web-based game where the classic social deduction game is played in the browser: secret roles are dealt and night actions and votes run in-app. Built with clean HTML, CSS and JavaScript.",
+      keyFeatures: ["Web-based game flow", "Role dealing and night actions", "Runs in the browser"],
       modelUrl: "",
-      githubUrl: "", liveUrl: "https://muawaz089.github.io/Mafia-Night/"
+      githubUrl: "https://github.com/Muawaz089/mafia-night", liveUrl: ""
     },
     {
       id: "customer-data", title: "Customer Data Cleanup", status: "Completed",
