@@ -83,7 +83,7 @@ window.SITE = {
       longDescription: "Furnora is a full-stack e-commerce store with a product showcase, cart and checkout. Each product opens in an interactive 3D viewer, and on phones the AR button places the item in your space.",
       keyFeatures: ["Interactive 3D product viewer", "AR placement on supported phones", "Product catalog, cart and checkout"],
       modelUrl: "",
-      githubUrl: "", liveUrl: "https://muawaz089.github.io/Furnora/"
+      githubUrl: "", liveUrl: "https://furnora-mu.vercel.app/"
     },
     {
       id: "mafia-night",
